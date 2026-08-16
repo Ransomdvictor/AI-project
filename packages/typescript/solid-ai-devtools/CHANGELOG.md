@@ -1,0 +1,74 @@
+# @tanstack/solid-ai-devtools
+
+## 0.2.2
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @tanstack/ai-devtools-core@0.2.2
+
+## 0.2.1
+
+### Patch Changes
+
+- Fix issue with double mounting of devtools ([#123](https://github.com/TanStack/ai/pull/123))
+
+- Updated dependencies [[`a19b247`](https://github.com/TanStack/ai/commit/a19b247d6e7fe44749ede2416e21c6d9e2045912)]:
+  - @tanstack/ai-devtools-core@0.2.1
+
+## 0.2.0
+
+### Minor Changes
+
+- Bump tanstack-devtools to 0.2.3 ([#204](https://github.com/TanStack/ai/pull/204))
+
+### Patch Changes
+
+- Updated dependencies [[`b2a5fab`](https://github.com/TanStack/ai/commit/b2a5fab6b4f2f6d9980c9691f7fc864f01eb48d1)]:
+  - @tanstack/ai-devtools-core@0.2.0
+
+## 0.1.2
+
+### Patch Changes
+
+- fix up readmes ([#188](https://github.com/TanStack/ai/pull/188))
+
+- Updated dependencies [[`181e0ac`](https://github.com/TanStack/ai/commit/181e0acdfb44b27db6cf871b36593c0f867cadf9)]:
+  - @tanstack/ai-devtools-core@0.1.2
+
+## 0.1.1
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @tanstack/ai-devtools-core@0.1.1
+
+## 0.1.0
+
+### Patch Changes
+
+- Updated dependencies [[`8d77614`](https://github.com/TanStack/ai/commit/8d776146f94ffd1579e1ab01b26dcb94d1bb3092)]:
+  - @tanstack/ai-devtools-core@0.1.0
+
+## 0.0.3
+
+### Patch Changes
+
+- Updated dependencies [[`52c3172`](https://github.com/TanStack/ai/commit/52c317244294a75b0c7f5e6cafc8583fbb6abfb7)]:
+  - @tanstack/ai-devtools-core@0.0.3
+
+## 0.0.2
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @tanstack/ai-devtools-core@0.0.2
+
+## 0.0.1
+
+### Patch Changes
+
+- Initial release of TanStack AI ([#72](https://github.com/TanStack/ai/pull/72))
+
+- Updated dependencies [[`a9b54c2`](https://github.com/TanStack/ai/commit/a9b54c21282d16036a427761e0784b159a6f2d99)]:
+  - @tanstack/ai-devtools-core@0.0.1

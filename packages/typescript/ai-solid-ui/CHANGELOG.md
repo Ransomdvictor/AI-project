@@ -1,0 +1,65 @@
+# @tanstack/ai-solid-ui
+
+## 0.3.0
+
+### Patch Changes
+
+- Updated dependencies [[`e52135f`](https://github.com/TanStack/ai/commit/e52135f6ec3285227679411636e208ae84a408d7)]:
+  - @tanstack/ai-client@0.3.0
+  - @tanstack/ai-solid@0.3.0
+
+## 0.2.1
+
+### Patch Changes
+
+- Updated dependencies [[`181e0ac`](https://github.com/TanStack/ai/commit/181e0acdfb44b27db6cf871b36593c0f867cadf9), [`181e0ac`](https://github.com/TanStack/ai/commit/181e0acdfb44b27db6cf871b36593c0f867cadf9)]:
+  - @tanstack/ai-solid@0.2.1
+  - @tanstack/ai-client@0.2.1
+
+## 0.2.0
+
+### Patch Changes
+
+- Updated dependencies [[`c5df33c`](https://github.com/TanStack/ai/commit/c5df33c2d3e72c3332048ffe7c64a553e5ea86fb)]:
+  - @tanstack/ai-client@0.2.0
+  - @tanstack/ai-solid@0.2.0
+
+## 0.1.0
+
+### Patch Changes
+
+- Updated dependencies [[`8d77614`](https://github.com/TanStack/ai/commit/8d776146f94ffd1579e1ab01b26dcb94d1bb3092)]:
+  - @tanstack/ai-client@0.1.0
+  - @tanstack/ai-solid@0.1.0
+
+## 0.0.3
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @tanstack/ai-client@0.0.3
+  - @tanstack/ai-solid@0.0.3
+
+## 0.0.2
+
+### Patch Changes
+
+- Updated dependencies [[`a7bd563`](https://github.com/TanStack/ai/commit/a7bd5639eb2fbf1b4169eb307f77149f4a85a915)]:
+  - @tanstack/ai-client@0.0.2
+  - @tanstack/ai-solid@0.0.2
+
+## 0.0.1
+
+### Patch Changes
+
+- initial release of AI ([#76](https://github.com/TanStack/ai/pull/76))
+
+## 0.0.1
+
+### Patch Changes
+
+- Initial release of TanStack AI ([#72](https://github.com/TanStack/ai/pull/72))
+
+- Updated dependencies [[`a9b54c2`](https://github.com/TanStack/ai/commit/a9b54c21282d16036a427761e0784b159a6f2d99)]:
+  - @tanstack/ai-client@0.0.1
+  - @tanstack/ai-solid@0.0.1

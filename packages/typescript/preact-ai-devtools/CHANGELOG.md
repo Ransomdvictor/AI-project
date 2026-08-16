@@ -1,0 +1,28 @@
+# @tanstack/preact-ai-devtools
+
+## 0.1.2
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @tanstack/ai-devtools-core@0.2.2
+
+## 0.1.1
+
+### Patch Changes
+
+- Fix issue with double mounting of devtools ([#123](https://github.com/TanStack/ai/pull/123))
+
+- Updated dependencies [[`a19b247`](https://github.com/TanStack/ai/commit/a19b247d6e7fe44749ede2416e21c6d9e2045912)]:
+  - @tanstack/ai-devtools-core@0.2.1
+
+## 0.1.0
+
+### Minor Changes
+
+- Initial release ([#204](https://github.com/TanStack/ai/pull/204))
+
+### Patch Changes
+
+- Updated dependencies [[`b2a5fab`](https://github.com/TanStack/ai/commit/b2a5fab6b4f2f6d9980c9691f7fc864f01eb48d1)]:
+  - @tanstack/ai-devtools-core@0.2.0

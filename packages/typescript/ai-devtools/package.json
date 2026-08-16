@@ -1,0 +1,61 @@
+{
+  "name": "@tanstack/ai-devtools-core",
+  "version": "0.2.2",
+  "description": "Core TanStack AI Devtools",
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TanStack/ai.git",
+    "directory": "packages/typescript/ai"
+  },
+  "type": "module",
+  "types": "./dist/esm/index.d.ts",
+  "module": "./dist/esm/index.js",
+  "exports": {
+    ".": {
+      "types": "./dist/esm/index.d.ts",
+      "import": "./dist/esm/index.js"
+    },
+    "./production": {
+      "types": "./dist/esm/production.d.ts",
+      "import": "./dist/esm/production.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "vite build",
+    "clean": "premove ./build ./dist",
+    "lint:fix": "eslint ./src --fix",
+    "test:build": "publint --strict",
+    "test:eslint": "eslint ./src",
+    "test:lib": "vitest --passWithNoTests",
+    "test:lib:dev": "pnpm test:lib --watch",
+    "test:types": "tsc"
+  },
+  "keywords": [
+    "ai",
+    "tanstack",
+    "sdk",
+    "llm",
+    "chat",
+    "embeddings"
+  ],
+  "dependencies": {
+    "@tanstack/ai": "workspace:*",
+    "@tanstack/devtools-ui": "^0.4.4",
+    "@tanstack/devtools-utils": "^0.3.0",
+    "goober": "^2.1.18",
+    "solid-js": "^1.9.10"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "4.0.14",
+    "jsdom": "^27.2.0",
+    "vite": "^7.2.7",
+    "vite-plugin-solid": "^2.11.10"
+  }
+}
